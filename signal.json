@@ -1,0 +1,12 @@
+{
+  "test_validation_mode": "subset",
+  "validation_test_files": [
+    "pkg/config/keynames_test.go",
+    "pkg/config/editor_presets_test.go",
+    "pkg/tasks/async_handler_test.go",
+    "pkg/tasks/tasks_test.go",
+    "pkg/cheatsheet/generate_test.go"
+  ],
+  "validation_test_file_count": 5,
+  "validation_tests_executed": null
+}
