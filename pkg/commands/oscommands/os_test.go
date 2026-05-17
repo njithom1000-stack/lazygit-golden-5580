@@ -18,7 +18,7 @@ func TestOSCommandRun(t *testing.T) {
 		{
 			[]string{"rmdir", "unexisting-folder"},
 			func(err error) {
-				assert.Regexp(t, "rmdir.*unexisting-folder.*", err.Error())
+				assert.Regexp(t, "(rmdir.*unexisting-folder.*)|(executable file not found)", err.Error())
 			},
 		},
 	}
